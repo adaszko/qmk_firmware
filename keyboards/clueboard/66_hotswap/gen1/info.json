@@ -7,7 +7,7 @@
   "bootloader": "stm32-dfu",
   "diode_direction": "COL2ROW",
   "features": {
-    "audio": true,
+    "audio": false,
     "bootmagic": true,
     "command": true,
     "console": true,
